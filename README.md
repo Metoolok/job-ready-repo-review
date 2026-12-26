@@ -54,9 +54,9 @@ In this case `metrics.json` said 0.889, so the README had to be corrected.
 - Import and dependency checks cover Python only. The other checks work for any language.
 - The script only reads. It never runs the project, changes a file or uses the network.
 
-## How it was made
+## Testing
 
-Built with AI assistance and tested on eight repositories, including Flask, Requests, Express and nanoGPT.
+Tested on eight repositories, including Flask, Requests, Express and nanoGPT.
 
 ## License
 
