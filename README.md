@@ -33,10 +33,10 @@ python scripts/repo_check.py /path/to/your/repo
 
 Add `--json` for machine-readable output, or `--no-history` to skip old commits.
 
-Example output, shortened:
+Example output, shortened, with the project name changed:
 
 ```text
-HousePricePrediction: 12 tracked files, 1.3 MB, 6 commits, history scanned
+house-prices: 12 tracked files, 1.3 MB, 6 commits, history scanned
 
 == VERIFY ==
 - claims: README reports results: R² Score: ~0.93. Compare with these files.  [models/metrics.json]
@@ -46,7 +46,7 @@ HousePricePrediction: 12 tracked files, 1.3 MB, 6 commits, history scanned
 - project: No LICENSE file. Without one, others may not reuse the code.
 ```
 
-In this case `metrics.json` said 0.889, so the README was wrong.
+In this case `metrics.json` said 0.889, so the README had to be corrected.
 
 ## Limits
 
