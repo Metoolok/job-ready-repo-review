@@ -1,3 +1,5 @@
+It is also on [Agensi](https://www.agensi.io/skills/job-ready-github-repo-review), free to use.
+
 # Job-Ready Repo Review
 
 An agent skill that reviews a GitHub repository the way a recruiter and a technical interviewer would, before you put the link on your CV.
